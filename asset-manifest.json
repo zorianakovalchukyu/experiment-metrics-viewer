@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/experiment-metrics-viewer/static/css/main.ee04ecf7.css",
+    "main.js": "/experiment-metrics-viewer/static/js/main.51d93ce2.js",
+    "static/js/453.c02bb138.chunk.js": "/experiment-metrics-viewer/static/js/453.c02bb138.chunk.js",
+    "index.html": "/experiment-metrics-viewer/index.html",
+    "main.ee04ecf7.css.map": "/experiment-metrics-viewer/static/css/main.ee04ecf7.css.map",
+    "main.51d93ce2.js.map": "/experiment-metrics-viewer/static/js/main.51d93ce2.js.map",
+    "453.c02bb138.chunk.js.map": "/experiment-metrics-viewer/static/js/453.c02bb138.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ee04ecf7.css",
+    "static/js/main.51d93ce2.js"
+  ]
+}
