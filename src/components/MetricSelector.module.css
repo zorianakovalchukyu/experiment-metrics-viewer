@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.metricLabel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+.metricLabel.selected {
+  background: #f2f3f2;
+}
+
+.checkbox {
+  margin-right: 6px;
+  accent-color: #53b175;
+}

@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.wrapper {
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.uploadLabel {
+  display: inline-block;
+  background-color: #53b175;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.uploadLabel:hover {
+  background-color: #4aa367;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.selectedFile {
+  margin-top: 10px;
+  font-style: italic;
+  color: #444;
+}
+
+.loadingText {
+  margin-top: 10px;
+  color: #d63384;
+  font-weight: 500;
+}
+
+.instructionsBox {
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px dashed #bbb;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  color: #555;
+  text-align: center;
+  max-width: 700px;
+}
+
+.instructionsTitle {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.instructionsList {
+  list-style: disc;
+  text-align: left;
+  padding-left: 40px;
+}
